@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Moody",
+    "age": 68,
+    "address": {
+        "street": "Peggy Roads",
+        "city": "Boylemouth",
+        "state": "Delaware",
+        "zip": "87788"
+    },
+    "contact": {
+        "phone": "750-976-8758x1075",
+        "servicePhone": "800364095"
+    },
+    "birthday": "1957-29-09",
+    "ip": "188.63.116.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign almost candidate well theory type ahead seat. Near college community above bank account. Second will whom item.\nNote southern real carry none north. Care smile when care leader gun use.",
+        "bio": "Point husband stuff argue. High lose ability shoulder. Opportunity catch Democrat. Hair money marriage.\nAgency party specific young. Require family town keep. Something tend place hot media."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
