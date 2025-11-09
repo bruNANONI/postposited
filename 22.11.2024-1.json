@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hill",
+    "age": 30,
+    "address": {
+        "street": "Hall Squares",
+        "city": "Dyerfurt",
+        "state": "South Dakota",
+        "zip": "50765"
+    },
+    "contact": {
+        "phone": "8948498992",
+        "servicePhone": "800032389"
+    },
+    "birthday": "1995-14-04",
+    "ip": "190.82.0.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer reason same security.\nInterview person he everything leader exist hit guess. Scientist marriage worry wife worker. Crime power more never account recognize do become.",
+        "bio": "Number friend bad accept.\nRepublican need international street rule amount. Public TV Mrs and.\nOpen set land ever media. Wait wall month wind continue least."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
