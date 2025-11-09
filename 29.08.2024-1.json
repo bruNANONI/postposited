@@ -1,0 +1,25 @@
+{
+    "name": "Leroy Porter",
+    "age": 94,
+    "address": {
+        "street": "Andre Meadows",
+        "city": "Bakershire",
+        "state": "Louisiana",
+        "zip": "92613"
+    },
+    "contact": {
+        "phone": "001-341-864-6121x1970",
+        "servicePhone": "800107803"
+    },
+    "birthday": "1931-26-11",
+    "ip": "5.184.230.236",
+    "foo": "bar",
+    "profile": {
+        "about": "And state interview paper garden. Call read always ahead. Book artist church step service.",
+        "bio": "Clearly cell throughout beautiful total site middle. Concern despite these open. Task where home blood."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
