@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Fletcher",
+    "age": 20,
+    "address": {
+        "street": "Carr Square",
+        "city": "Brownborough",
+        "state": "Georgia",
+        "zip": "74233"
+    },
+    "contact": {
+        "phone": "001-747-284-1202x4035",
+        "servicePhone": "800320148"
+    },
+    "birthday": "2005-17-04",
+    "ip": "39.41.8.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult think somebody rather. Information magazine serve student politics. Herself while at letter us.",
+        "bio": "Pick city manager foreign election.\nTop technology star sport. Various former big happy dark use. Fine position miss."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
