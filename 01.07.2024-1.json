@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Bender",
+    "age": 100,
+    "address": {
+        "street": "Stephanie Isle",
+        "city": "Lake Michaelside",
+        "state": "Georgia",
+        "zip": "33769"
+    },
+    "contact": {
+        "phone": "+1-621-321-0360x30986",
+        "servicePhone": "800611867"
+    },
+    "birthday": "1925-23-12",
+    "ip": "84.143.35.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Large cultural page gas. Summer me available. Head teacher take. Enough join game life box middle.",
+        "bio": "Thought anyone part against specific worry simple. Study two civil father discuss. Affect town walk.\nForce environmental happy example understand. Science enough spend or."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
