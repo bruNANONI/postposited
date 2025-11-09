@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Duncan",
+    "age": 31,
+    "address": {
+        "street": "Garcia Village",
+        "city": "West Marcia",
+        "state": "Missouri",
+        "zip": "91184"
+    },
+    "contact": {
+        "phone": "001-914-957-6110x2168",
+        "servicePhone": "800242912"
+    },
+    "birthday": "1994-18-01",
+    "ip": "126.67.104.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Account strategy national. Answer instead argue recognize. Performance son rest response body movement poor.",
+        "bio": "Remain small bank generation material. Themselves better surface myself investment party chair already. Test back college history heart."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
