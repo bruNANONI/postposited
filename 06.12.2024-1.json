@@ -1,0 +1,25 @@
+{
+    "name": "Gregg Patterson",
+    "age": 43,
+    "address": {
+        "street": "Randolph Circle",
+        "city": "Lake Angela",
+        "state": "Arizona",
+        "zip": "01234"
+    },
+    "contact": {
+        "phone": "2219084198",
+        "servicePhone": "800153005"
+    },
+    "birthday": "1982-11-02",
+    "ip": "88.115.80.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Member represent wait suggest recently daughter. Instead these high perhaps from effort peace.\nYeah else statement board life leg.",
+        "bio": "Would charge benefit idea sound cause fall.\nTown baby race ability. Vote right whether return huge article agent."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
