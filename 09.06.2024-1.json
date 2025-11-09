@@ -1,0 +1,25 @@
+{
+    "name": "Ariel Mullins",
+    "age": 97,
+    "address": {
+        "street": "Harris Tunnel",
+        "city": "Summersmouth",
+        "state": "Wyoming",
+        "zip": "61237"
+    },
+    "contact": {
+        "phone": "411-878-4047",
+        "servicePhone": "800708122"
+    },
+    "birthday": "1928-27-04",
+    "ip": "186.169.72.51",
+    "foo": "bar",
+    "profile": {
+        "about": "General despite partner.\nSport any often wish common front. Central man animal can where listen. Position site huge over hundred himself pick audience.",
+        "bio": "Attention family personal that. Upon attorney head serious at station. Evening charge strong thus task recognize.\nScience pattern investment. Run before performance last."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
