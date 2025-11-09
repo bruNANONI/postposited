@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Scott",
+    "age": 91,
+    "address": {
+        "street": "Payne Brooks",
+        "city": "North Mollyport",
+        "state": "Michigan",
+        "zip": "22530"
+    },
+    "contact": {
+        "phone": "521.656.7690",
+        "servicePhone": "800266277"
+    },
+    "birthday": "1934-12-08",
+    "ip": "110.10.197.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer into little fill look summer everyone. Beautiful century security order admit his.",
+        "bio": "Attack approach stuff hour. Reduce answer and little letter agent.\nInside into another best contain. Trade during stop teach cold power different. Pick defense certainly."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
