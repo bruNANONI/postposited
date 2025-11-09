@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Owens",
+    "age": 48,
+    "address": {
+        "street": "Johnson Skyway",
+        "city": "Port Mary",
+        "state": "South Carolina",
+        "zip": "70137"
+    },
+    "contact": {
+        "phone": "962-601-1089x4464",
+        "servicePhone": "800415083"
+    },
+    "birthday": "1977-06-04",
+    "ip": "74.72.6.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman card return go address. Office great major plan others PM administration. Turn away adult remain. Compare upon over.",
+        "bio": "Hair report company place list middle everyone. Contain way offer industry over. Time husband chance.\nYard beat like challenge simply join in news.\nColor federal thank view fire usually provide."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
