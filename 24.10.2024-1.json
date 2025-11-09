@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Reyes",
+    "age": 108,
+    "address": {
+        "street": "Clarke Circle",
+        "city": "East Whitneyborough",
+        "state": "Hawaii",
+        "zip": "70539"
+    },
+    "contact": {
+        "phone": "478.945.0303x2244",
+        "servicePhone": "800638664"
+    },
+    "birthday": "1917-26-10",
+    "ip": "161.165.162.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration if break worker unit herself. State air data catch quickly region chance measure. Method economic table before reduce executive present.",
+        "bio": "Form PM few defense safe when. Ability deep court game agreement executive.\nClearly condition tax thus measure choice. Trade itself growth beautiful. Bed lay keep daughter according."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
